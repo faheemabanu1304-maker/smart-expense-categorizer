@@ -1,0 +1,13 @@
+date,description,amount,category
+2026-12-11 14:22:40,ordered chicken biryani,200.0,Food
+2026-12-11 14:23:19,uber ride,150.0,Travel
+2026-12-11 14:23:38,current bill,1500.0,Bills
+2026-12-11 15:55:16,premium,1000.0,Bills
+2026-12-11 19:12:16,ordered mandhi,100.0,Food
+2026-12-11 19:12:20,ordered mandhi,100.0,Food
+2026-12-11 19:15:46,bought oil,20.0,Shopping
+2026-12-11 19:16:23,subscription,199.0,Entertainment
+2026-12-11 20:22:59,buys chocolate,10.0,Food
+2026-12-11 20:27:15,booking auto,100.0,Travel
+2026-12-11 20:27:46,booking car,5000.0,Travel
+2026-12-11 20:47:55,order dosa from restaurant,80.0,Food
