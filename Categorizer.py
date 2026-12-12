@@ -1,7 +1,7 @@
 #load the saved model and vectorizer and make prediction
 import joblib
-model=joblib.load("models/expense_model.pkl")
-vectorizer=joblib.load("models/tfidf_vectorizer.pkl")
+model=joblib.load("expense_model.pkl")
+vectorizer=joblib.load("tfidf_vectorizer.pkl")
 def predict_expense(description):
     text_features=vectorizer.transform([description])
     prediction=model.predict(text_features)
