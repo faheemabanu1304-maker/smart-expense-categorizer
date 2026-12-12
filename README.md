@@ -49,7 +49,7 @@ How to Run the Project
       pip install -r requirements.txt
       
 3. (Optional) Run the model training script to regenerate the .pkl model files:
-   python <your_training_file_name>.py
+   python train_model.py
 
 4. Launch the Streamlit application:
    streamlit run app.py
